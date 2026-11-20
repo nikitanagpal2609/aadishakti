@@ -24,11 +24,11 @@ Needs Node 18.18 or newer.
 
 ## 2. Set up enquiry emails (Resend, free tier)
 
-1. Create an account at https://resend.com using **nagpalnikita200@gmail.com**.
+1. Create an account at https://resend.com using **chouhansandeep82@gmail.com**.
 2. Dashboard > API Keys > create a key. Copy it.
 3. Put it in `.env.local` as `RESEND_API_KEY=...` (and later in Vercel, step 3).
 
-`ENQUIRY_TO` is already set to `nagpalnikita200@gmail.com`, and `ENQUIRY_FROM` uses Resend's sandbox sender
+`ENQUIRY_TO` is already set to `chouhansandeep82@gmail.com`, and `ENQUIRY_FROM` uses Resend's sandbox sender
 `onboarding@resend.dev`. **The sandbox sender can only deliver to the email your Resend account was created with**,
 which is exactly what you want for now.
 
@@ -48,7 +48,7 @@ Replies go straight to the visitor (the email's reply-to is their address).
    `RESEND_API_KEY`, `ENQUIRY_TO`, `ENQUIRY_FROM`, `NEXT_PUBLIC_SITE_URL`
    (use your real address, e.g. `https://www.aadishaktigroup.in`, no trailing slash).
 4. Deploy. Then Settings > Domains to attach your domain.
-5. Send yourself a test enquiry from the live Contact page and check nagpalnikita200@gmail.com (and spam).
+5. Send yourself a test enquiry from the live Contact page and check chouhansandeep82@gmail.com (and spam).
 
 Changing an environment variable requires a redeploy to take effect.
 
