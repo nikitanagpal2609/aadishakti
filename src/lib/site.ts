@@ -4,8 +4,8 @@ export const SITE = {
   url: (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://aadishaktigroup.in').replace(/\/$/, ''),
   email: 'info@aadishaktigroup.in',
   phones: [
-    { label: 'Sandeep Kumar', display: '8571889995', tel: '+918571889995' },
-    { label: 'Arvil Singh', display: '9810731389', tel: '+919810731389' },
+    { label: 'Sandeep Kumar', display: '+91 8571889995', tel: '+918571889995' },
+    { label: 'Arvil Singh', display: '+91 9810731389', tel: '+919810731389' },
   ],
   founded: '2018',
 } as const;
