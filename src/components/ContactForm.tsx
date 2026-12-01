@@ -67,7 +67,7 @@ export default function ContactForm() {
     <form id="enq" noValidate autoComplete="on" onSubmit={onSubmit}>
       <div className="row">
         {field('name', <>
-          <label htmlFor="f-name">Your name <i>*</i></label>
+          <label htmlFor="f-name">Your Name <i>*</i></label>
           <input id="f-name" name="name" type="text" maxLength={80} autoComplete="name" required onInput={clear('name')} />
           <div className="err">Please enter your name.</div>
         </>)}
@@ -95,7 +95,7 @@ export default function ContactForm() {
         </select>
       </div>
       {field('message', <>
-        <label htmlFor="f-msg">Project details <i>*</i></label>
+        <label htmlFor="f-msg">Project Details <i>*</i></label>
         <textarea id="f-msg" name="message" maxLength={2000} required onInput={clear('message')} />
         <div className="err">Please tell us a little about your project (at least 10 characters).</div>
       </>)}
@@ -104,7 +104,7 @@ export default function ContactForm() {
         <input id="f-hp" name="website" type="text" tabIndex={-1} autoComplete="off" />
       </div>
       <button className="btn btn-primary" id="send" type="submit" disabled={sending}>
-        {sending ? 'Sending…' : 'Send enquiry'}
+        {sending ? 'Sending…' : 'Send Enquiry'}
       </button>
       <div
         className={`status${status.kind === 'ok' ? ' ok' : status.kind === 'fail' ? ' fail' : ''}`}

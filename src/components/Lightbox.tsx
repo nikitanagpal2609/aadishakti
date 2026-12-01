@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, type KeyboardEvent, type MouseEvent } from 'react';
 
-export type LightboxItem = { src: string; cap: string; loc: string };
+export type LightboxItem = { src: string; cap: string; loc: string; w?: number; h?: number };
 
 /** Accessible photo viewer built on the native <dialog> element (focus trap + Esc handled by the browser). */
 export default function Lightbox({
@@ -47,7 +47,7 @@ export default function Lightbox({
         ) : null}
         {item ? (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={item.src} alt={`${item.cap}, ${item.loc}`} />
+          <img key={item.src} src={item.src} alt={`${item.cap}, ${item.loc}`} width={item.w} height={item.h} />
         ) : null}
         <div className="lb-cap">
           <b>{item?.cap}</b>

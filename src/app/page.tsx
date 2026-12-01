@@ -12,25 +12,24 @@ export const metadata: Metadata = {
 
 const CLIENT_STRIP = [
   'Irrigation & Water Resources Dept, Haryana', 'Adani Group', 'Indian Railways', 'UPPCL', 'Public Health Dept, Haryana', 'Bajel',
-  'PWD (B&R)', 'Jakson Limited', 'Military Engineer Services', 'RITES', 'Bharat Petroleum', 'ACME Solar',
-  'Haryana Power Generation Corporation', 'Jain Irrigation Systems', 'Public Health Dept, Assam', 'Omaxe Construction',
+  'PWD (B&R)', 'Jakson Limited', 'Military Engineer Services', 'Public Health Dept, Assam', 'Omaxe Construction',
 ];
 
 const SERVICES = [
-  { href: '/services#electrical', img: 'solar-roof-b.jpg', alt: 'Rooftop solar panels', title: 'Electrical and power', text: 'Installations, panels, earthing, lighting, solar and street lighting.' },
-  { href: '/services#substations', img: 'sub-structure-a.jpg', alt: 'Substation structure', title: 'Power substations', text: '11, 33 and 66 kV substations, from foundations to erection.' },
-  { href: '/services#telecom', img: 'th-pole.jpg', alt: 'Aerial fibre work', title: 'Telecom and fibre', text: 'OFC networks and telecom tower sites in India and Thailand.' },
-  { href: '/services#mechanical', img: 'mech-axial-pump.jpg', alt: 'Large pump unit', title: 'Mechanical', text: 'Pumping systems, canal gates, pipelines and tower installation.' },
-  { href: '/services#civil', img: 'geo-nashik-rig.jpg', alt: 'Borehole drilling rig', title: 'Civil and geotechnical', text: 'Soil investigation, surveys, testing and structural design.' },
+  { href: '/services#electrical', img: 'solar-roof-b.jpg', alt: 'Rooftop solar panels', title: 'Electrical and Power', text: 'Installations, Panels, Earthing, Lighting, Solar and Street Lighting.' },
+  { href: '/services#substations', img: 'sub-structure-a.jpg', alt: 'Substation structure', title: 'Power Substations', text: '33/11 kV Substations, from Foundations to Erection.' },
+  { href: '/services#telecom', img: 'th-pole.jpg', alt: 'Aerial fibre work', title: 'Telecom and Fibre', text: 'OFC Networks and Telecom Tower Sites in India and Thailand.' },
+  { href: '/services#mechanical', img: 'mech-axial-pump.jpg', alt: 'Large pump unit', title: 'Mechanical', text: 'Pumping Systems, Canal Gates, Pipelines and Tower Installation.' },
+  { href: '/services#civil', img: 'geo-nashik-rig.jpg', alt: 'Borehole drilling rig', title: 'Civil and Geotechnical', text: 'Soil Investigation, Surveys, Testing and Structural Design.' },
 ];
 
 const SLIDES = [
-  { cat: 'sub', img: 'sub-site-wide.jpg', alt: 'Substation yard under construction', chip: 'Power substations', title: '11, 33 and 66 kV substations', text: 'Civil foundations, equipment installation and structural erection in Haryana and Maharashtra.' },
-  { cat: 'sol', img: 'ev-ambedkarnagar.jpg', alt: 'Groundwork for an EV charging station', chip: 'EV charging', title: 'EV charging stations for Adani Group', text: 'Ongoing work in Uttar Pradesh. Adani TotalEnergies E-Mobility named us top performing vendor for Q2 FY26.' },
-  { cat: 'tel', img: 'tower-site-b.jpg', alt: 'Telecom tower base and foundation', chip: 'Telecom and fibre', title: 'Telecom towers and OFC networks', text: 'Fibre splicing, joint closures and tower-site works, in India and in Thailand.' },
-  { cat: 'geo', img: 'geo-cores-a.jpg', alt: 'Core samples in a sample box', chip: 'Geotechnical', title: 'Geotechnical investigation', text: 'Borehole drilling and soil investigation for rope-ways, MES sites and more than 200 road surveys.' },
-  { cat: 'civ', img: 'road-agwanpur.jpg', alt: 'Bitumen road works in Agwanpur', chip: 'Roads', title: 'Bitumen road construction for PWD', text: 'Road works executed for the Public Works Department in Uttar Pradesh.' },
-  { cat: 'sol', img: 'solar-roof-a.jpg', alt: '5 kW rooftop solar structure', chip: 'Solar', title: '5 kW rooftop solar', text: 'Mounting structure, PV module installation, conduit work and commissioning.' },
+  { cat: 'sub', img: 'sub-site-wide.jpg', alt: 'Substation yard under construction', chip: 'Power substations', title: '33/11 kV Substations', text: 'Civil Foundations, Equipment Installation and Structural Erection in Haryana and Maharashtra.' },
+  { cat: 'ev', img: 'ev-ambedkarnagar.jpg', alt: 'Groundwork for an EV charging station', chip: 'EV Charging', title: 'EV Charging Stations for Adani Group', text: 'Ongoing work in Uttar Pradesh. Adani TotalEnergies E-Mobility named us Top Performing Vendor for Q2 FY26.' },
+  { cat: 'tel', img: 'tower-site-b.jpg', alt: 'Telecom tower base and foundation', chip: 'Telecom and Fibre', title: 'Telecom Towers and OFC Networks', text: 'Fibre Splicing, Joint Closures and Tower-Site Works, in India and in Thailand.' },
+  { cat: 'geo', img: 'geo-cores-a.jpg', alt: 'Core samples in a sample box', chip: 'Geotechnical', title: 'Geotechnical Investigation', text: 'Borehole Drilling and Soil Investigation for Rope-Ways, MES Sites and more than 200 Road Surveys.' },
+  { cat: 'civ', img: 'road-agwanpur.jpg', alt: 'Bitumen road works in Agwanpur', chip: 'Roads', title: 'Bitumen Road Construction for PWD', text: 'Road works executed for the Public Works Department in Uttar Pradesh.' },
+  { cat: 'sol', img: 'solar-roof-a.jpg', alt: '5 kW rooftop solar structure', chip: 'Solar', title: '5 kW Rooftop Solar', text: 'Mounting Structure, PV Module Installation, Conduit work and Commissioning.' },
 ];
 
 export default function HomePage() {
@@ -53,8 +52,8 @@ export default function HomePage() {
             <span className="l2"><Words text="Energizing futures." start={0.55} step={0.12} /></span>
           </h1>
           <p className="lead">
-            Aadi Shakti Enterprises is an engineering, infrastructure and EPC company. We build power substations, telecom and fibre
-            networks, pump stations, roads and foundations in India and Thailand.
+            Aadi Shakti Enterprises is an Engineering, Infrastructure and EPC company. We build Power Substations, Telecom and Fibre
+            Networks, Pump Stations, Roads and Foundations in India and Thailand.
           </p>
           <div className="cta">
             <Link className="btn btn-light" href="/contact">Contact us</Link>
@@ -67,9 +66,15 @@ export default function HomePage() {
       <section className="stats" aria-label="At a glance">
         <div className="wrap stats-in" data-stagger>
           <div className="stat"><b>2018</b><span>Started as a general works contractor</span></div>
-          <div className="stat"><b><span className="count" data-to="100">100</span>+</b><span>Employees and partners in our teams</span></div>
-          <div className="stat"><b><span className="count" data-to="200">200</span>+</b><span>Road survey projects across different states</span></div>
-          <div className="stat"><b><span className="count" data-to="3">3</span></b><span>Offices in Rohtak, Lucknow and Pathum Thani</span></div>
+          <div className="stat"><b><span className="count" data-to="100">100</span><span className="plus">+</span></b><span>Employees and partners in our teams</span></div>
+          <div className="stat"><b><span className="count" data-to="200">200</span><span className="plus">+</span></b><span>Road survey projects across different states</span></div>
+          <div className="stat stat-offices">
+            <ul>
+              <li><strong>Head Office</strong><span>Rohtak</span></li>
+              <li><strong>Corporate Office</strong><span>Lucknow</span></li>
+              <li><strong>Global Offices</strong><span>Pathum Thani, Thailand &amp; other</span></li>
+            </ul>
+          </div>
         </div>
       </section>
 
@@ -86,11 +91,10 @@ export default function HomePage() {
             <SectionHead title="Built on expertise and human connections." style={{ marginBottom: 22 }} />
             <div data-anim="up" data-delay="150">
               <p>
-                Aadi Shakti Enterprises began in 2018 as a general works contractor. Today we are an engineering, infrastructure and EPC
-                company working in power distribution, electrical substations, transmission lines, renewable energy, EV-charging
-                infrastructure, civil construction and telecom projects.
+                Aadi Shakti Enterprises is an Engineering, Infrastructure and EPC company delivering Power Distribution, Substation,
+                Transmission Line, Renewable Energy, EV-Charging, Civil and Telecom/OFC projects across India.
               </p>
-              <p>More than 100 employees and partners make up our teams, and we act as main contractor for industrial, commercial, public and government projects.</p>
+              <p>Quality, Safety and Customer Satisfaction drive our work, with an experienced team that delivers on time and to industry standards.</p>
               <Link className="btn btn-line" href="/about">About us</Link>
             </div>
           </div>
@@ -102,7 +106,7 @@ export default function HomePage() {
 
       <section className="sec mist">
         <div className="wrap">
-          <SectionHead title="What we do" lead="Five areas of work, delivered from design and supply through installation, testing and commissioning." />
+          <SectionHead title="What we do" lead="Five areas of work, delivered from Design and Supply through Installation, Testing and Commissioning." />
           <div className="svc-grid" data-stagger>
             {SERVICES.map((s) => (
               <Link key={s.href} className="svc-card" href={s.href}>
@@ -117,7 +121,7 @@ export default function HomePage() {
       <section className="sec">
         <div className="wrap">
           <SectionHead title="Projects delivered and in progress." lead="A selection of our work, with photographs taken on site." />
-          <Carousel label="Featured projects" autoplay dots>
+          <Carousel label="Featured projects" autoplay loop dots>
             {SLIDES.map((s) => (
               <article className="slide feat-slide" aria-roledescription="slide" key={s.title}>
                 <div className="s-txt">

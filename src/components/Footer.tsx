@@ -20,7 +20,7 @@ export default function Footer() {
               <li><Link href="/about">About</Link></li>
               <li><Link href="/services">Services</Link></li>
               <li><Link href="/projects">Projects</Link></li>
-              <li><Link href="/quality">Quality &amp; safety</Link></li>
+              <li><Link href="/quality">Quality &amp; Safety</Link></li>
               <li><Link href="/clients">Clients</Link></li>
               <li><Link href="/contact">Contact us</Link></li>
             </ul>
@@ -39,7 +39,7 @@ export default function Footer() {
         </div>
         <div className="f-bar">
           <span>© {new Date().getFullYear()} {SITE.name}. All rights reserved.</span>
-          <span>Electrical, mechanical, civil and telecom engineering.</span>
+          <span>Electrical, Mechanical, Civil and Telecom Engineering.</span>
         </div>
       </div>
     </footer>
