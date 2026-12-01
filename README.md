@@ -46,7 +46,7 @@ Replies go straight to the visitor (the email's reply-to is their address).
 2. vercel.com > Add New > Project > import the repo. Framework is detected as Next.js. Do not change build settings.
 3. Settings > Environment Variables, add for Production (and Preview):
    `RESEND_API_KEY`, `ENQUIRY_TO`, `ENQUIRY_FROM`, `NEXT_PUBLIC_SITE_URL`
-   (use your real address, e.g. `https://www.aadishaktigroup.in`, no trailing slash).
+   (use your real address, e.g. `https://aadishaktigroup.co.in`, no trailing slash).
 4. Deploy. Then Settings > Domains to attach your domain.
 5. Send yourself a test enquiry from the live Contact page and check chouhansandeep82@gmail.com (and spam).
 
@@ -60,7 +60,7 @@ offices, Thailand, phone and email); one `<h1>` per page; descriptive alt text; 
 with reserved dimensions (good for Core Web Vitals); self-hosted fonts; and the full photo gallery present in the HTML.
 
 To do after launch:
-- Set `NEXT_PUBLIC_SITE_URL` to the real domain (the default `https://aadishaktigroup.in` is an assumption).
+- Set `NEXT_PUBLIC_SITE_URL` to the real domain (the default is `https://aadishaktigroup.co.in`).
 - Add the site in Google Search Console and submit `/sitemap.xml`. Do the same in Bing Webmaster Tools.
 - Create or claim a Google Business Profile for the Rohtak and Lucknow offices, using the same name, address and phone as the site.
 - Keep adding real project pages and photos over time; fresh, specific content is what ranks.

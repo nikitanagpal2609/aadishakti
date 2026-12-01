@@ -1,7 +1,7 @@
 export const SITE = {
   name: 'Aadi Shakti Enterprises',
   tagline: 'Powering development. Energizing futures.',
-  url: (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://aadishaktigroup.in').replace(/\/$/, ''),
+  url: (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://aadishaktigroup.co.in').replace(/\/$/, ''),
   email: 'info@aadishaktigroup.in',
   phones: [
     { label: 'Sandeep Kumar', display: '+91 8571889995', tel: '+918571889995' },
@@ -14,7 +14,7 @@ export const NAV = [
   { href: '/about', label: 'About' },
   { href: '/services', label: 'Services' },
   { href: '/projects', label: 'Projects' },
-  { href: '/quality', label: 'Quality & safety' },
+  { href: '/quality', label: 'Quality & Safety' },
   { href: '/clients', label: 'Clients' },
 ] as const;
 

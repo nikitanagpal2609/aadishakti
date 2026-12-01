@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 
 const GROUPS: { title: string; items: string[] }[] = [
   {
-    title: 'Government and public sector',
+    title: 'Government and Public Sector',
     items: [
       'Irrigation & Water Resources Department, Haryana', 'Public Health Department, Haryana', 'Public Health Department, Assam',
       'PWD (B&R), Haryana', 'PWD (B&R), Himachal Pradesh', 'PWD (B&R), Uttarakhand', 'Haryana Police Housing Corporation',
@@ -35,8 +35,8 @@ export default function ClientsPage() {
     <>
       <Banner
         crumb="Clients"
-        title="Trusted by government departments, utilities and industry."
-        lead="The organisations we have built, installed and investigated for."
+        title="Trusted by Government Departments, Utilities and Industry."
+        lead="The Organisations we have Built, Installed and Investigated for."
         image="hero.jpg"
         position="50% 30%"
       />

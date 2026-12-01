@@ -39,6 +39,28 @@ export default function Header() {
   // close the mobile menu after navigating
   useEffect(() => setOpen(false), [pathname]);
 
+  // no page scrolling behind the open menu; padding keeps the layout from shifting when the scrollbar goes
+  useEffect(() => {
+    if (!open) return;
+    const { body, documentElement: root } = document;
+    const prev = { root: root.style.overflow, padding: body.style.paddingRight };
+    const scrollbar = window.innerWidth - root.clientWidth;
+    // lock html only: overflow on body would make it a scroll container and unpin the sticky header
+    root.style.overflow = 'hidden';
+    if (scrollbar > 0) body.style.paddingRight = `${scrollbar}px`;
+
+    // the hamburger is hidden above 1100px, so release the lock if the window is widened
+    const wide = window.matchMedia('(min-width: 1101px)');
+    const onWide = () => wide.matches && setOpen(false);
+    wide.addEventListener('change', onWide);
+
+    return () => {
+      wide.removeEventListener('change', onWide);
+      root.style.overflow = prev.root;
+      body.style.paddingRight = prev.padding;
+    };
+  }, [open]);
+
   return (
     <header className={`nav${scrolled ? ' scrolled' : ''}${open ? ' open' : ''}`} id="nav">
       <div className="wrap nav-in">

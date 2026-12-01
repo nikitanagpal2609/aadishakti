@@ -15,7 +15,7 @@ export default function ContactPage() {
     <>
       <Banner
         crumb="Contact"
-        title="Tell us about your project."
+        title="Tell us about your Project."
         lead="Send an enquiry and our team will get back to you by email or phone."
         image="sub-switchgear.jpg"
         position="50% 45%"
@@ -35,14 +35,14 @@ export default function ContactPage() {
                   <a href="mailto:aadishaktienterprises21@gmail.com">aadishaktienterprises21@gmail.com</a>
                 </div>
                 <div>
-                  <b>Arvil Singh</b><span>&nbsp;</span>
+                  <b>Arvil Singh</b><span>Project Head</span>
                   <a href={`tel:${SITE.phones[1].tel}`}>{SITE.phones[1].display}</a>
                   <a href="mailto:arvil.singh@aadishaktigroup.in">arvil.singh@aadishaktigroup.in</a>
                 </div>
               </div>
             </div>
             <div className="form-card" data-anim="right">
-              <h3>Send an enquiry</h3>
+              <h3>Send an Enquiry</h3>
               <p>Fields marked with <i style={{ fontStyle: 'normal', color: 'var(--c600)' }}>*</i> are required.</p>
               <ContactForm />
             </div>

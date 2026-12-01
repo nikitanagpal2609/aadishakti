@@ -4,6 +4,7 @@ import './globals.css';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import Effects from '@/components/Effects';
+import BackToTop from '@/components/BackToTop';
 import JsonLd from '@/components/JsonLd';
 import { SITE } from '@/lib/site';
 
@@ -25,7 +26,7 @@ export const metadata: Metadata = {
   keywords: [
     'power substation contractor',
     'EPC contractor India',
-    '11 kV 33 kV 66 kV substation',
+    '11 kV 33 kV substation',
     'OFC fibre installation',
     'geotechnical investigation',
     'electrical contractor Haryana',
@@ -43,6 +44,7 @@ export const metadata: Metadata = {
   },
   twitter: { card: 'summary_large_image', title: `${SITE.name} | ${SITE.tagline}`, description: DESCRIPTION },
   robots: { index: true, follow: true },
+  verification: process.env.GOOGLE_SITE_VERIFICATION ? { google: process.env.GOOGLE_SITE_VERIFICATION } : undefined,
 };
 
 export const viewport: Viewport = { themeColor: '#8E1218', width: 'device-width', initialScale: 1 };
@@ -68,6 +70,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main id="main">{children}</main>
         <Footer />
         <Effects />
+        <BackToTop />
       </body>
     </html>
   );

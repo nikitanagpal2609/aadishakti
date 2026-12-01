@@ -35,8 +35,8 @@ export default function AboutPage() {
     <>
       <Banner
         crumb="About"
-        title="Built on expertise and human connections."
-        lead="An engineering, infrastructure and EPC company that began in 2018 and now works across India and Thailand."
+        title="Built on Expertise and Human Connections."
+        lead="An Engineering, Infrastructure and EPC company that began in 2018 and now works across India and Thailand."
         image="sub-structure-a.jpg"
         position="50% 30%"
       />
@@ -47,20 +47,21 @@ export default function AboutPage() {
             <SectionHead title="Who we are" />
             <div data-anim="up" data-delay="100">
               <p>
-                Aadi Shakti Enterprises (ASE) began in 2018 as a general works contractor. Today we are an engineering, infrastructure and EPC
-                company working in power distribution, electrical substations, transmission lines, renewable energy, EV-charging
-                infrastructure, civil construction and telecom and OFC projects.
+                Aadi Shakti Enterprises (ASE) is a forward-thinking, fast-moving business working across Electrical, Mechanical, Road-Highway,
+                Civil Construction, Property Management and Allied Services in Pan India. Over the years we have built Experience in Design
+                and build Solutions, Project Management, building Trades and related Engineering Works, and today we are an EPC Company across
+                Power, Renewable Energy, Civil and Telecom.
               </p>
               <p>
-                Knowledge, efficient management and transparency guide how we work. More than 100 employees and partners make up a professional
-                and scalable workforce. We act as main contractor for small and medium-sized industrial, commercial, public and government
-                projects, coordinating specialist trades and adding design inputs and engineering solutions where they help the client.
+                With more than 100 Employees and Partners, we act as main
+                Contractor for small and medium-sized Industrial, Commercial, Public and Government projects, coordinating specialist trades
+                and offering Design inputs and Engineering solutions as value-added services.
               </p>
             </div>
             <div className="values" data-stagger>
-              <div><h3>Quality</h3><p>Committed to delivering excellence in every project.</p></div>
-              <div><h3>Commitment</h3><p>Dedicated to our promises and client satisfaction.</p></div>
-              <div><h3>Innovation</h3><p>Embracing new ideas and technology for better solutions.</p></div>
+              <div><h3>Quality</h3><p>Committed to Delivering Excellence in every Project.</p></div>
+              <div><h3>Commitment</h3><p>Dedicated to our Promises and Client Satisfaction.</p></div>
+              <div><h3>Innovation</h3><p>Embracing New Ideas and Technology for Better Solutions.</p></div>
             </div>
             <dl className="facts" data-anim="up">
               <dt>Firm</dt><dd>Aadi Shakti Enterprises</dd>
@@ -84,9 +85,11 @@ export default function AboutPage() {
           </div>
         </div>
         <div className="wrap">
-          <div className="why" data-stagger style={{ marginTop: 'clamp(40px,5vw,64px)' }} aria-label="Why clients choose us">
-            <div>Experienced team</div><div>Quality assurance</div><div>Timely delivery</div><div>Customer satisfaction</div><div>Safety and compliance</div>
+          <h3 className="sub-h" data-anim="up">Our commitment</h3>
+          <div className="why" data-stagger style={{ marginTop: 0 }} aria-label="Our commitment">
+            <div>Quality and technical excellence</div><div>Safety-first working approach</div><div>Timely project completion</div><div>Cost-effective engineering solutions</div><div>Client satisfaction and transparency</div>
           </div>
+          <p className="sign-off" data-anim="up">Aadi Shakti Enterprises – Building Trust Through Quality, Engineering and Commitment.</p>
         </div>
       </section>
 
@@ -95,10 +98,10 @@ export default function AboutPage() {
           <SectionHead title="Our journey so far" lead="Milestones from our company profile." />
           <div className="timeline">
             <span className="tl-fill" />
-            <article className="tl-item" data-anim="left"><b>2018</b><p>Aadi Shakti Enterprises begins as a general works contractor.</p></article>
+            <article className="tl-item" data-anim="left"><b>2018</b><p>Aadi Shakti Enterprises begins as a General Works Contractor.</p></article>
             <article className="tl-item" data-anim="right"><b>2023–24</b><p>11 kV substation completed at Charkhi Dadri, Haryana.</p></article>
             <article className="tl-item" data-anim="left"><b>October 2025</b><p>Adani TotalEnergies E-Mobility names us its top performing vendor for Q2 FY26.</p></article>
-            <article className="tl-item" data-anim="right"><b>2026</b><p>33 kV and 66 kV substations at Aurangabad, Maharashtra, and OFC network works in Thailand.</p></article>
+            <article className="tl-item" data-anim="right"><b>2026</b><p>33/11 kV substations at Rahatgaon and Sillod, Maharashtra, and OFC network works in Thailand.</p></article>
           </div>
         </div>
       </section>
@@ -114,7 +117,7 @@ export default function AboutPage() {
               <li className="step" key={t}><span className="n">{i + 1}</span><h3>{t}</h3><p>{d}</p></li>
             ))}
           </ol>
-          <p className="slogan" data-anim="up"><span>Plan smart.</span><span>Build better.</span><span>Deliver value.</span></p>
+          <p className="slogan" data-anim="up"><span>Plan Smart.</span><span>Build Better.</span><span>Deliver Value.</span></p>
           <p className="note" data-anim="up">
             We follow progress in energy efficiency and sustainability, combining new technologies with proven techniques so we can help clients choose the best options to include in the plan.
           </p>
@@ -123,7 +126,7 @@ export default function AboutPage() {
 
       <section className="sec">
         <div className="wrap">
-          <SectionHead title="Our teams in the field" lead="The people who build, install and investigate on our sites." />
+          <SectionHead title="Our Teams in the Field" lead="The people who Build, Install and Investigate on our sites." />
           <Carousel label="Photos of our teams" variant="multi" bar>
             {TEAM.map(([img, cap]) => (
               <div className="slide" key={img}>

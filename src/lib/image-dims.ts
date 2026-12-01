@@ -12,6 +12,14 @@ export const DIMS: Record<string, [number, number]> = {
     714,
     415
   ],
+  "civil-jjm-meghalaya-1.png": [
+    1247,
+    682
+  ],
+  "civil-jjm-meghalaya-2.png": [
+    1617,
+    785
+  ],
   "civil-pump-house.jpg": [
     554,
     389
@@ -19,6 +27,38 @@ export const DIMS: Record<string, [number, number]> = {
   "civil-tower-structure.jpg": [
     422,
     400
+  ],
+  "elec-dtr-pole.jpg": [
+    567,
+    746
+  ],
+  "elec-pole-erection-a.jpg": [
+    660,
+    757
+  ],
+  "elec-pole-erection-b.jpg": [
+    570,
+    745
+  ],
+  "elec-pole-erection-c.jpg": [
+    555,
+    747
+  ],
+  "elec-pole-shifting.jpg": [
+    585,
+    736
+  ],
+  "elec-substation-control-room.jpg": [
+    1632,
+    747
+  ],
+  "elec-substation-tn-building.jpg": [
+    1246,
+    702
+  ],
+  "elec-substation-tn-yard.jpg": [
+    1252,
+    697
   ],
   "ev-ambedkarnagar.jpg": [
     1100,
@@ -112,6 +152,22 @@ export const DIMS: Record<string, [number, number]> = {
     568,
     250
   ],
+  "mivan-shuttering-1.png": [
+    940,
+    529
+  ],
+  "mivan-shuttering-2.png": [
+    495,
+    876
+  ],
+  "mivan-shuttering-3.png": [
+    919,
+    510
+  ],
+  "mivan-shuttering-4.png": [
+    940,
+    536
+  ],
   "ofc-01.jpg": [
     825,
     1100
@@ -164,10 +220,6 @@ export const DIMS: Record<string, [number, number]> = {
     501,
     681
   ],
-  "road-parikshitgarh.jpg": [
-    494,
-    693
-  ],
   "solar-pump.jpg": [
     686,
     531
@@ -183,6 +235,50 @@ export const DIMS: Record<string, [number, number]> = {
   "solar-roof-c.jpg": [
     825,
     1100
+  ],
+  "sub-eq-100kva-termination.png": [
+    392,
+    706
+  ],
+  "sub-eq-busbar.png": [
+    1090,
+    621
+  ],
+  "sub-eq-control-room-panels.png": [
+    1072,
+    611
+  ],
+  "sub-eq-ct-crp.png": [
+    340,
+    602
+  ],
+  "sub-eq-earthing.png": [
+    342,
+    602
+  ],
+  "sub-eq-isolator.png": [
+    347,
+    616
+  ],
+  "sub-eq-lightning-arrester.png": [
+    1102,
+    622
+  ],
+  "sub-eq-marshalling-box.png": [
+    1147,
+    631
+  ],
+  "sub-eq-pt.png": [
+    350,
+    595
+  ],
+  "sub-eq-transformer-5mva.png": [
+    1090,
+    612
+  ],
+  "sub-eq-vcb.png": [
+    345,
+    602
   ],
   "sub-site-wide.jpg": [
     1100,

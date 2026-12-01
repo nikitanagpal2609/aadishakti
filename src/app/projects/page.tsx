@@ -34,7 +34,7 @@ export default function ProjectsPage() {
       <Banner
         crumb="Projects"
         title="Projects delivered and in progress."
-        lead="Power, telecom, geotechnical and road projects, with photographs taken on site."
+        lead="Power, Telecom, Geotechnical and Road Projects, with Photographs taken on site."
         image="sub-site-wide.jpg"
         position="50% 72%"
       />
@@ -45,22 +45,22 @@ export default function ProjectsPage() {
             <FilterLink cat="sub" className="card c1">
               <Pic name="sub-site-wide.jpg" alt="Substation yard under construction at Rahatgaon" sizes="(max-width: 980px) 100vw, 58vw" />
               <div className="card-body">
-                <span className="chip">Power substations</span>
-                <h3>11, 33 and 66 kV substations</h3>
+                <span className="chip">Power Substations</span>
+                <h3>11 kV and 33/11 kV Substations</h3>
                 <p className="loc">Haryana and Maharashtra</p>
-                <p>Civil foundations, equipment installation and structural erection.</p>
+                <p>Civil Foundations, Equipment Installation and Structural Erection.</p>
                 <ul>
                   <li>11 kV, Charkhi Dadri, Haryana (2023–24)</li>
-                  <li>33 kV, Aurangabad, Maharashtra (2026)</li>
-                  <li>66 kV, Aurangabad, Maharashtra (2026)</li>
+                  <li>33/11 kV, Rahatgaon, Aurangabad, Maharashtra (2026)</li>
+                  <li>33/11 kV, Sillod, Aurangabad, Maharashtra (2026)</li>
                 </ul>
               </div>
             </FilterLink>
-            <FilterLink cat="sol" className="card c2">
+            <FilterLink cat="ev" className="card c2">
               <Pic name="ev-basti.jpg" alt="Groundwork for an EV charging station in Basti, Uttar Pradesh" sizes="(max-width: 980px) 100vw, 42vw" />
               <div className="card-body">
-                <span className="chip">EV charging</span>
-                <h3>EV charging stations for Adani Group</h3>
+                <span className="chip">EV Charging</span>
+                <h3>EV Charging Stations for Adani Group</h3>
                 <p className="loc">Uttar Pradesh, ongoing</p>
                 <p>Named top performing vendor by Adani TotalEnergies E-Mobility for Q2 FY26.</p>
               </div>
@@ -68,40 +68,58 @@ export default function ProjectsPage() {
             <FilterLink cat="tel" className="card c3">
               <Pic name="th-team.jpg" alt="Three Aadi Shakti engineers in grey uniforms and safety vests in Thailand" sizes="(max-width: 980px) 100vw, 42vw" />
               <div className="card-body">
-                <span className="chip">Telecom and fibre</span>
+                <span className="chip">Telecom and Fibre</span>
                 <h3>OFC project in Thailand</h3>
                 <p className="loc">Thailand</p>
-                <p>Fibre splicing, joint closures and OFC network installation.</p>
+                <p>Fibre Splicing, Joint Closures and OFC Network Installation.</p>
               </div>
             </FilterLink>
             <FilterLink cat="geo" className="card c4">
               <Pic name="geo-nashik-rig.jpg" alt="Borehole drilling rig at a geotechnical site" sizes="(max-width: 980px) 100vw, 50vw" />
               <div className="card-body">
                 <span className="chip">Geotechnical</span>
-                <h3>Geotechnical investigation</h3>
+                <h3>Geotechnical Investigation</h3>
                 <p className="loc">Maharashtra, Himachal Pradesh, Uttarakhand and more</p>
-                <p>Soil investigations for MES at Leh, Amritsar and Auli, and more than 200 road surveys.</p>
+                <p>Soil Investigations for MES at Leh, Amritsar and Auli, and more than 200 Road Surveys.</p>
               </div>
             </FilterLink>
             <FilterLink cat="civ" className="card c5">
               <Pic name="road-agwanpur.jpg" alt="Excavator on a bitumen road construction site in Agwanpur" sizes="(max-width: 980px) 100vw, 50vw" />
               <div className="card-body">
                 <span className="chip">Roads</span>
-                <h3>Bitumen road construction, PWD</h3>
+                <h3>Bitumen Road Construction, PWD</h3>
                 <p className="loc">Agwanpur and Mawana, Uttar Pradesh</p>
                 <p>Road works executed for the Public Works Department.</p>
               </div>
             </FilterLink>
+            <FilterLink cat="civ" className="card c6">
+              <Pic name="civil-jjm-meghalaya-1.png" alt="Blue and white painted water supply structure at a JJM site in Meghalaya" sizes="(max-width: 980px) 100vw, 33vw" />
+              <div className="card-body">
+                <span className="chip">Jal Jeevan Mission</span>
+                <h3>JJM project, Meghalaya</h3>
+                <p className="loc">Meghalaya</p>
+                <p>Works for the Jal Jeevan Mission, including Solar Installations.</p>
+              </div>
+            </FilterLink>
+            <FilterLink cat="civ" className="card c7">
+              <Pic name="mivan-shuttering-3.png" alt="Row of multi-storey concrete building blocks built with Mivan shuttering" sizes="(max-width: 980px) 100vw, 50vw" />
+              <div className="card-body">
+                <span className="chip">Building Construction</span>
+                <h3>Mivan Shuttering</h3>
+                <p className="loc">Multi-storey building blocks</p>
+                <p>Mivan Shuttering works for cast-in-place concrete building blocks.</p>
+              </div>
+            </FilterLink>
           </div>
-          <p className="also" data-anim="up">Also on our project list: electrical work on the Ganga Expressway, and 5 kW rooftop solar installations.</p>
+          <p className="also" data-anim="up">Also on our project list: electrical work on the Ganga Expressway, Adani EV charging stations across India, power distribution pole erection, DTR pole and pole shifting works in Tamil Nadu (Madurai and Kallakurichi), a substation structure in Tamil Nadu, solar work for the JJM project in Meghalaya, civil works in Ayodhya and Aurangabad, PWD road works in Uttar Pradesh (Kampil, Hardoi, Meerut, Bareilly, Moradabad and Baghpat), and 5 kW rooftop solar installations.</p>
         </div>
       </section>
 
       <section className="sec mist">
         <div className="wrap">
           <SectionHead
-            title="Geotechnical track record"
-            lead="Rope-way and site investigations carried out for temples, shrines and defence sites, plus more than 200 road survey projects across different states."
+            title="Geotechnical Track Record"
+            lead="Rope-Way and Site Investigations carried out for Temples, Shrines and Defence Sites, plus more than 200 Road Survey Projects across different States."
           />
           <ul className="geo-list" data-stagger>
             {GEO_TRACK.map((t) => <li key={t}>{t}</li>)}

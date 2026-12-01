@@ -3,6 +3,7 @@ import Pic from '@/components/Pic';
 import Banner from '@/components/Banner';
 import SectionHead from '@/components/SectionHead';
 import CtaBand from '@/components/CtaBand';
+import { DIMS } from '@/lib/image-dims';
 
 export const metadata: Metadata = {
   title: 'Quality and safety',
@@ -12,21 +13,28 @@ export const metadata: Metadata = {
   openGraph: { url: '/quality', title: 'Quality and safety | Aadi Shakti Enterprises' },
 };
 
+const HSE_PHOTOS = [
+  ['hse-1.jpg', 'Worker in helmet and safety harness on an elevated structure'],
+  ['hse-2.jpg', 'Worker in helmet and orange vest at a site fence'],
+  ['hse-3.jpg', 'Worker in high-visibility vest and safety gear on open ground'],
+  ['hse-4.jpg', 'Site crew gathered at the base of a lattice structure'],
+] as const;
+
 const QUALITY = [
-  ['Process excellence', 'Long-term quality control through established processes and systems.'],
-  ['Quality culture', 'Policies and procedures that guide how our people work.'],
-  ['Client-focused standards', 'We identify and control the quality standard and design quality our clients define.'],
-  ['Quality planning', 'We set the measures for the quality required, including construction methods, equipment, materials and personnel.'],
-  ['Right first time', 'All parties work together to deliver the best, first time.'],
-  ['Continuous improvement', 'A process for correcting potential quality deficiencies as they arise.'],
+  ['Process Excellence', 'Long-term quality control through established processes and systems.'],
+  ['Quality Culture', 'Policies and procedures that guide how our people work.'],
+  ['Client-Focused Standards', 'We identify and control the quality standard and design quality our clients define.'],
+  ['Quality Planning', 'We set the measures for the quality required, including construction methods, equipment, materials and personnel.'],
+  ['Right First Time', 'All parties work together to deliver the best, first time.'],
+  ['Continuous Improvement', 'A process for correcting potential quality deficiencies as they arise.'],
 ] as const;
 
 const SAFETY = [
-  ['Safety first', 'The safety and wellbeing of our people is our top priority.'],
-  ['Risk management', 'Proactive identification, assessment and control of risks.'],
-  ['Training and awareness', 'Continuous training to build a strong safety culture.'],
+  ['Safety First', 'The safety and wellbeing of our people is our top priority.'],
+  ['Risk Management', 'Proactive identification, assessment and control of risks.'],
+  ['Training and Awareness', 'Continuous training to build a strong safety culture.'],
   ['Compliance', 'Strict adherence to legal requirements and industry standards.'],
-  ['Continuous improvement', 'Regular audits and reviews to improve performance.'],
+  ['Continuous Improvement', 'Regular audits and reviews to improve performance.'],
 ] as const;
 
 const Cards = ({ items }: { items: readonly (readonly [string, string])[] }) => (
@@ -41,8 +49,8 @@ export default function QualityPage() {
   return (
     <>
       <Banner
-        crumb="Quality & safety"
-        title="Quality, health, safety and environment come first."
+        crumb="Quality & Safety"
+        title="Quality, Health, Safety and Environment come first."
         lead="HSEQ is the foundation of our operations: a safe and healthy workplace, environmental responsibility and quality in every project."
         image="tower-site-b.jpg"
         position="50% 60%"
@@ -66,7 +74,7 @@ export default function QualityPage() {
               </p>
             </div>
           </div>
-          <h3 className="sub-h" data-anim="up">Our quality principles</h3>
+          <h3 className="sub-h" data-anim="up">Our Quality Principles</h3>
           <Cards items={QUALITY} />
         </div>
       </section>
@@ -96,10 +104,10 @@ export default function QualityPage() {
           <h3 className="sub-h" data-anim="up">Our safety commitments</h3>
           <Cards items={SAFETY} />
           <div className="hse-photos" data-stagger>
-            <Pic name="hse-1.jpg" alt="Worker in helmet and safety harness on an elevated structure" sizes="(max-width: 640px) 50vw, 25vw" />
-            <Pic name="hse-2.jpg" alt="Worker in helmet and orange vest at a site fence" sizes="(max-width: 640px) 50vw, 25vw" />
-            <Pic name="hse-3.jpg" alt="Worker in high-visibility vest and safety gear on open ground" sizes="(max-width: 640px) 50vw, 25vw" />
-            <Pic name="hse-4.jpg" alt="Site crew gathered at the base of a lattice structure" sizes="(max-width: 640px) 50vw, 25vw" />
+            {HSE_PHOTOS.map(([name, alt]) => {
+              const [w, h] = DIMS[name];
+              return <Pic key={name} name={name} alt={alt} sizes="(max-width: 640px) 50vw, 25vw" style={{ flexGrow: w / h }} />;
+            })}
           </div>
         </div>
       </section>
