@@ -72,7 +72,7 @@ export const DIMS: Record<string, [number, number]> = {
     799,
     616
   ],
-  "geo-kashwari.jpg": [
+  "geo-kashwari-v2.jpg": [
     524,
     686
   ],
@@ -80,7 +80,7 @@ export const DIMS: Record<string, [number, number]> = {
     941,
     698
   ],
-  "geo-nashik-rig.jpg": [
+  "geo-nashik-rig-v2.jpg": [
     525,
     704
   ],
