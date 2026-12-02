@@ -17,14 +17,14 @@ const CLIENT_STRIP = [
 
 const SERVICES = [
   { href: '/services#electrical', img: 'solar-roof-b.jpg', alt: 'Rooftop solar panels', title: 'Electrical and Power', text: 'Installations, Panels, Earthing, Lighting, Solar and Street Lighting.' },
-  { href: '/services#substations', img: 'sub-structure-a.jpg', alt: 'Substation structure', title: 'Power Substations', text: '33/11 kV Substations, from Foundations to Erection.' },
+  { href: '/services#substations', img: 'sub-structure-a.jpg', alt: 'Substation structure', title: 'Power Substations', text: '33/11 KV Substations, from Foundations to Erection.' },
   { href: '/services#telecom', img: 'th-pole.jpg', alt: 'Aerial fibre work', title: 'Telecom and Fibre', text: 'OFC Networks and Telecom Tower Sites in India and Thailand.' },
   { href: '/services#mechanical', img: 'mech-axial-pump.jpg', alt: 'Large pump unit', title: 'Mechanical', text: 'Pumping Systems, Canal Gates, Pipelines and Tower Installation.' },
-  { href: '/services#civil', img: 'geo-nashik-rig.jpg', alt: 'Borehole drilling rig', title: 'Civil and Geotechnical', text: 'Soil Investigation, Surveys, Testing and Structural Design.' },
+  { href: '/services#civil', img: 'geo-nashik-rig-v2.jpg', alt: 'Borehole drilling rig', title: 'Civil and Geotechnical', text: 'Soil Investigation, Surveys, Testing and Structural Design.' },
 ];
 
 const SLIDES = [
-  { cat: 'sub', img: 'sub-site-wide.jpg', alt: 'Substation yard under construction', chip: 'Power substations', title: '33/11 kV Substations', text: 'Civil Foundations, Equipment Installation and Structural Erection in Haryana and Maharashtra.' },
+  { cat: 'sub', img: 'sub-site-wide.jpg', alt: 'Substation yard under construction', chip: 'Power substations', title: '33/11 KV Substations', text: 'Civil Foundations, Equipment Installation and Structural Erection in Haryana and Maharashtra.' },
   { cat: 'ev', img: 'ev-ambedkarnagar.jpg', alt: 'Groundwork for an EV charging station', chip: 'EV Charging', title: 'EV Charging Stations for Adani Group', text: 'Ongoing work in Uttar Pradesh. Adani TotalEnergies E-Mobility named us Top Performing Vendor for Q2 FY26.' },
   { cat: 'tel', img: 'tower-site-b.jpg', alt: 'Telecom tower base and foundation', chip: 'Telecom and Fibre', title: 'Telecom Towers and OFC Networks', text: 'Fibre Splicing, Joint Closures and Tower-Site Works, in India and in Thailand.' },
   { cat: 'geo', img: 'geo-cores-a.jpg', alt: 'Core samples in a sample box', chip: 'Geotechnical', title: 'Geotechnical Investigation', text: 'Borehole Drilling and Soil Investigation for Rope-Ways, MES Sites and more than 200 Road Surveys.' },

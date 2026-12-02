@@ -7,7 +7,7 @@ import CtaBand from '@/components/CtaBand';
 export const metadata: Metadata = {
   title: 'Services',
   description:
-    'Electrical installations, 11 kV and 33/11 kV substations, telecom and fibre networks, mechanical works and civil and geotechnical engineering.',
+    'Electrical installations, 11 KV and 33/11 KV substations, telecom and fibre networks, mechanical works and civil and geotechnical engineering.',
   alternates: { canonical: '/services' },
   openGraph: { url: '/services', title: 'Services | Aadi Shakti Enterprises' },
 };
@@ -75,7 +75,7 @@ const CIVIL: Def[] = [
 
 const SUBSTATION_SCOPE: Def[] = [
   ['Civil', 'Soil investigation, earthwork, RCC foundations, control room building and boundary wall.'],
-  ['Electrical', '33 kV bay equipment, transformer, 11 kV switchgear, panels, cabling, earthing and commissioning.'],
+  ['Electrical', '33 KV bay equipment, transformer, 11 KV switchgear, panels, cabling, earthing and commissioning.'],
   ['Site execution', 'Reporting, inspections, client coordination and handover.'],
 ];
 
@@ -124,17 +124,17 @@ export default function ServicesPage() {
         <section className="svc flip" id="substations">
           <div className="svc-img cham" data-anim="wipe"><Pic name="sub-structure-a.jpg" alt="Steel gantry structure and equipment foundations at a substation site" sizes="(max-width: 980px) 100vw, 40vw" /></div>
           <div>
-            <div data-anim="up"><h2>Power Substations: 11 kV and 33/11 kV</h2><span className="rule" /></div>
+            <div data-anim="up"><h2>Power Substations: 11 KV and 33/11 KV</h2><span className="rule" /></div>
             <p data-anim="up" data-delay="100">
               We have built substations for Haryana irrigation and in Maharashtra. The work covers precise civil foundations, equipment
               installation and structural erection, for a robust and safe power supply.
             </p>
             <ul className="milestones" data-stagger>
-              <li><b>2026</b><span>33/11 kV substation, Rahatgaon, Aurangabad, Maharashtra</span></li>
-              <li><b>2026</b><span>33/11 kV substation, Sillod, Aurangabad, Maharashtra</span></li>
+              <li><b>2026</b><span>33/11 KV substation, Rahatgaon, Aurangabad, Maharashtra</span></li>
+              <li><b>2026</b><span>33/11 KV substation, Sillod, Aurangabad, Maharashtra</span></li>
             </ul>
             <p className="mini" data-anim="up"><strong>Related scope:</strong> consumer and HT/LT transformer substations, HT/LT control panels, switching stations, earthing and lightning protection.</p>
-            <h3 className="core-h" data-anim="up">What a 33/11 kV substation project covers</h3>
+            <h3 className="core-h" data-anim="up">What a 33/11 KV substation project covers</h3>
             <Defs items={SUBSTATION_SCOPE} />
           </div>
         </section>
@@ -158,7 +158,7 @@ export default function ServicesPage() {
         </section>
 
         <section className="svc" id="civil">
-          <div className="svc-img cham" data-anim="wipe"><Pic name="geo-nashik-rig.jpg" alt="Engineer beside a borehole drilling rig on a geotechnical investigation site" sizes="(max-width: 980px) 100vw, 40vw" /></div>
+          <div className="svc-img cham" data-anim="wipe"><Pic name="geo-nashik-rig-v2.jpg" alt="Engineer beside a borehole drilling rig on a geotechnical investigation site" sizes="(max-width: 980px) 100vw, 40vw" /></div>
           <div>
             <div data-anim="up"><h2>Civil and Geotechnical Engineering</h2><span className="rule" /></div>
             <p data-anim="up" data-delay="100">Civil engineering, geotechnical investigation, surveying, testing and structural consultancy for buildings, roads, bridges, industrial projects and infrastructure.</p>

@@ -159,7 +159,7 @@ export const GALLERY: GalleryItem[] = [
   "h": 825
  },
  {
-  "src": "/images/geo-nashik-rig.jpg",
+  "src": "/images/geo-nashik-rig-v2.jpg",
   "cat": "geo",
   "cap": "Borehole Drilling Rig",
   "loc": "Nashik, Maharashtra",
@@ -183,7 +183,7 @@ export const GALLERY: GalleryItem[] = [
   "h": 698
  },
  {
-  "src": "/images/geo-kashwari.jpg",
+  "src": "/images/geo-kashwari-v2.jpg",
   "cat": "geo",
   "cap": "Borehole with Site Team",
   "loc": "Kashwari, Himachal Pradesh",
@@ -659,23 +659,23 @@ export const GALLERY: GalleryItem[] = [
   "src": "/images/sub-eq-transformer-5mva.png",
   "cat": "sub",
   "cap": "5 MVA Power Transformer",
-  "loc": "33/11 kV substation",
+  "loc": "33/11 KV substation",
   "w": 1090,
   "h": 612
  },
  {
   "src": "/images/sub-eq-busbar.png",
   "cat": "sub",
-  "cap": "33 kV Incoming Busbar",
-  "loc": "33/11 kV substation",
+  "cap": "33 KV Incoming Busbar",
+  "loc": "33/11 KV substation",
   "w": 1090,
   "h": 621
  },
  {
   "src": "/images/sub-eq-lightning-arrester.png",
   "cat": "sub",
-  "cap": "33 kV Lightning Arresters",
-  "loc": "33/11 kV substation",
+  "cap": "33 KV Lightning Arresters",
+  "loc": "33/11 KV substation",
   "w": 1102,
   "h": 622
  },
@@ -683,7 +683,7 @@ export const GALLERY: GalleryItem[] = [
   "src": "/images/sub-eq-marshalling-box.png",
   "cat": "sub",
   "cap": "AC/DC Distribution and Marshalling Boxes",
-  "loc": "33/11 kV substation",
+  "loc": "33/11 KV substation",
   "w": 1147,
   "h": 631
  },
@@ -691,7 +691,7 @@ export const GALLERY: GalleryItem[] = [
   "src": "/images/sub-eq-control-room-panels.png",
   "cat": "sub",
   "cap": "Control Room Panels",
-  "loc": "33/11 kV substation",
+  "loc": "33/11 KV substation",
   "w": 1072,
   "h": 611
  },
