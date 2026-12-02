@@ -1,4 +1,4 @@
-export const SCOPE_TITLE = '33/11 kV AIS outdoor substation: scope of work';
+export const SCOPE_TITLE = '33/11 KV AIS outdoor substation: scope of work';
 export const SCOPE_INTRO = 'Project configuration: 33/11 kV air-insulated (AIS) outdoor substation with one 5 MVA power transformer.';
 
 export const SCOPE_CIVIL = [
