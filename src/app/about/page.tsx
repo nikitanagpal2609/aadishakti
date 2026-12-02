@@ -15,10 +15,10 @@ export const metadata: Metadata = {
 const TEAM = [
   ['rahat-team.jpg', 'Site team at the Rahatgaon substation, Maharashtra'],
   ['th-team.jpg', 'Project team, OFC project in Thailand'],
-  ['geo-kashwari.jpg', 'Borehole site team at Kashwari, Himachal Pradesh'],
+  ['geo-kashwari-v2.jpg', 'Borehole site team at Kashwari, Himachal Pradesh'],
   ['tower-crew.jpg', 'Site crew at a tower location'],
   ['ofc-04.jpg', 'Splicing a fibre joint closure'],
-  ['geo-nashik-rig.jpg', 'Borehole drilling at Nashik, Maharashtra'],
+  ['geo-nashik-rig-v2.jpg', 'Borehole drilling at Nashik, Maharashtra'],
   ['ofc-01.jpg', 'Fibre splicing at height'],
   ['rahat-control-room.jpg', 'Control room building, Rahatgaon'],
 ] as const;
@@ -99,9 +99,9 @@ export default function AboutPage() {
           <div className="timeline">
             <span className="tl-fill" />
             <article className="tl-item" data-anim="left"><b>2018</b><p>Aadi Shakti Enterprises begins as a General Works Contractor.</p></article>
-            <article className="tl-item" data-anim="right"><b>2023–24</b><p>11 kV substation completed at Charkhi Dadri, Haryana.</p></article>
+            <article className="tl-item" data-anim="right"><b>2023–24</b><p>11 KV substation completed at Charkhi Dadri, Haryana.</p></article>
             <article className="tl-item" data-anim="left"><b>October 2025</b><p>Adani TotalEnergies E-Mobility names us its top performing vendor for Q2 FY26.</p></article>
-            <article className="tl-item" data-anim="right"><b>2026</b><p>33/11 kV substations at Rahatgaon and Sillod, Maharashtra, and OFC network works in Thailand.</p></article>
+            <article className="tl-item" data-anim="right"><b>2026</b><p>33/11 KV substations at Rahatgaon and Sillod, Maharashtra, and OFC network works in Thailand.</p></article>
           </div>
         </div>
       </section>

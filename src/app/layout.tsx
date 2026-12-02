@@ -26,7 +26,7 @@ export const metadata: Metadata = {
   keywords: [
     'power substation contractor',
     'EPC contractor India',
-    '11 kV 33 kV substation',
+    '11 KV 33 KV substation',
     'OFC fibre installation',
     'geotechnical investigation',
     'electrical contractor Haryana',

@@ -46,13 +46,13 @@ export default function ProjectsPage() {
               <Pic name="sub-site-wide.jpg" alt="Substation yard under construction at Rahatgaon" sizes="(max-width: 980px) 100vw, 58vw" />
               <div className="card-body">
                 <span className="chip">Power Substations</span>
-                <h3>11 kV and 33/11 kV Substations</h3>
+                <h3>11 KV and 33/11 KV Substations</h3>
                 <p className="loc">Haryana and Maharashtra</p>
                 <p>Civil Foundations, Equipment Installation and Structural Erection.</p>
                 <ul>
-                  <li>11 kV, Charkhi Dadri, Haryana (2023–24)</li>
-                  <li>33/11 kV, Rahatgaon, Aurangabad, Maharashtra (2026)</li>
-                  <li>33/11 kV, Sillod, Aurangabad, Maharashtra (2026)</li>
+                  <li>11 KV, Charkhi Dadri, Haryana (2023–24)</li>
+                  <li>33/11 KV, Rahatgaon, Aurangabad, Maharashtra (2026)</li>
+                  <li>33/11 KV, Sillod, Aurangabad, Maharashtra (2026)</li>
                 </ul>
               </div>
             </FilterLink>
@@ -75,7 +75,7 @@ export default function ProjectsPage() {
               </div>
             </FilterLink>
             <FilterLink cat="geo" className="card c4">
-              <Pic name="geo-nashik-rig.jpg" alt="Borehole drilling rig at a geotechnical site" sizes="(max-width: 980px) 100vw, 50vw" />
+              <Pic name="geo-nashik-rig-v2.jpg" alt="Borehole drilling rig at a geotechnical site" sizes="(max-width: 980px) 100vw, 50vw" />
               <div className="card-body">
                 <span className="chip">Geotechnical</span>
                 <h3>Geotechnical Investigation</h3>
